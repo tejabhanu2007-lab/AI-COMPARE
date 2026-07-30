@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AI Compare</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>AI Compare</h1>
+
+    <p class="subtitle">
+        Compare responses from Gemini, Llama and DeepSeek side by side
+    </p>
+
+    <textarea
+        id="prompt"
+        placeholder="Ask anything...">
+    </textarea>
+
+    <button id="generateBtn">
+
+        ✨ Generate Responses
+
+    </button>
+
+    <div class="responses">
+
+        <!-- Gemini -->
+
+        <div class="card">
+
+            <div class="card-header">
+
+                <h2>🤖 Gemini</h2>
+
+                <button
+                    class="copy-btn"
+                    data-target="gemini">
+
+                    📋 Copy
+
+                </button>
+
+            </div>
+
+            <p id="gemini">
+
+Your Gemini response will appear here...
+
+            </p>
+
+        </div>
+
+        <!-- Llama -->
+
+        <div class="card">
+
+            <div class="card-header">
+
+                <h2>🦙 Llama</h2>
+
+                <button
+                    class="copy-btn"
+                    data-target="llama">
+
+                    📋 Copy
+
+                </button>
+
+            </div>
+
+            <p id="llama">
+
+Your Llama response will appear here...
+
+            </p>
+
+        </div>
+
+        <!-- DeepSeek -->
+
+        <div class="card">
+
+            <div class="card-header">
+
+                <h2>🧠 DeepSeek</h2>
+
+                <button
+                    class="copy-btn"
+                    data-target="deepseek">
+
+                    📋 Copy
+
+                </button>
+
+            </div>
+
+            <p id="deepseek">
+
+Your DeepSeek response will appear here...
+
+            </p>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>

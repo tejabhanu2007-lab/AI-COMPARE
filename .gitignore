@@ -1,0 +1,15 @@
+# Python cache
+backend/__pycache__/
+*.pyc
+
+# Virtual environment
+backend/venv/
+
+# Environment variables
+backend/.env
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
